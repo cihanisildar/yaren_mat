@@ -1,0 +1,39 @@
+📐 1. Hafta Ödevi: 7. Sınıf Matematik Öğrenme ve Test Uygulaması
+🗓️ Uygulama İsmi: Yaren Matematik
+🎯 Amaç
+Bu ödevin temel amacı, 7. sınıf matematik konularını pekiştiren, öğrencilerin eğlenerek öğrenebileceği ve aynı zamanda rekabet unsuru taşıyan bir web/mobil uygulama geliştirmektir.
+
+📝 Ödev Açıklaması
+Aşağıda belirtilen özelliklere sahip, 7. sınıf öğrencilerine yönelik bir matematik öğrenme ve test uygulaması geliştirmeniz gerekmektedir:
+
+1. Konu Kapsamı
+Uygulamanın kapsayacağı 7. sınıf matematik üniteleri şunlardır:
+
+1. ÜNİTE: Tam sayılarla işlemler
+
+2. ÜNİTE: Rasyonel Sayılar
+
+3. ÜNİTE: Cebirsel İfadeler - Eşitlik ve Denklem
+
+4. ÜNİTE: Oran ve Orantı - Yüzdeler
+
+5. ÜNİTE: Doğrular ve açılar, çokgenler, çember ve daire
+
+6. ÜNİTE: Veri analizi
+
+2. Uygulama Özellikleri (Gereksinimler)
+Özellik	Açıklama
+Konu Anlatımı	Her ünite veya alt konu için özet, anlaşılır ve görsel destekli konu anlatım bölümleri olmalı.
+Eğlenceli ve Öğretici Testler	Konu anlatımlarını pekiştirecek, öğrencilerin sıkılmayacağı, çoktan seçmeli, doğru/yanlış veya boşluk doldurma gibi farklı formatlarda testler sunulmalı.
+Kullanım Kolaylığı	Uygulama arayüzü (UI/UX), 7. sınıf öğrencilerinin kolaylıkla navigasyon yapabileceği ve kullanabileceği bir formatta olmalıdır. (Renk seçimi, font büyüklüğü vb. öğrenci dostu olmalı.)
+Puanlama ve Veritabanı	Öğrencilerin testlerde verdiği doğru cevaplara göre puanları hesaplanmalı. Bu puanlar, seçtiğiniz herhangi bir veritabanında (örn: Firebase, MongoDB, PostgreSQL vb.) güvenli bir şekilde kaydedilmelidir.
+Soru Ekleme Bölümü	Öğrencilerin uygulama için yeni bir soru önerebileceği veya anlamadığı konularla ilgili soru sorabileceği basit bir form/alan bulunmalıdır.
+
+💡 Beklenen Çıktılar (Teslimat)
+Ödevi teslim ederken aşağıdaki iki maddeyi Markdown dosyanıza veya repo'nuzun README.md dosyasına ekleyiniz:
+
+Uygulamanın Çalışan Linki (Deployment Linki): Uygulamanızı yayınladığınız (örneğin Netlify, Vercel, Firebase Hosting, Heroku vb.) canlı bağlantı adresi.
+
+GitHub Repo Kodu: Geliştirdiğiniz uygulamanın tüm kaynak kodlarını içeren GitHub depo bağlantısı.
+
+Başarılar dilerim! Kodlarken yaratıcılığınızı kullanmaktan çekinmeyin
